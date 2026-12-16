@@ -1,0 +1,11 @@
+Artemis STM32 Firmware Licence
+
+Copyright © 2026 Trinity Labs. All rights reserved.
+
+Permission is granted to copy, install and redistribute the unmodified Artemis STM32 firmware binary, including as part of independently built or modified Artemis OS distributions, for use with Trinity Labs Artemis hardware.
+
+This permission does not grant access to the firmware source code or permission to distribute modified firmware binaries.
+
+This notice must accompany redistributed copies of the firmware. Third-party components remain subject to their respective licence terms.
+
+That being said, the Artemis Communication Protocol acp.py and related midlayer scripts fall under GPLv3.

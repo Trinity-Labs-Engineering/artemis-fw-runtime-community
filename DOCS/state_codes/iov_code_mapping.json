@@ -1,0 +1,2950 @@
+{
+  "schema_version": 2,
+  "description": "Canonical valid IOV descriptors; paired-loop relays are resolved against route anchors.",
+  "states": [
+    {
+      "iov": "0x10",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x11",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x12",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x13",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x14",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x15",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x16",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x17",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x18",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x19",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x1A",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x1B",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x1C",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x1D",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x1E",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x1F",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x20",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x21",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x22",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x23",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x24",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x25",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x26",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x27",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x28",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x29",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x2A",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x2B",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x2C",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x2D",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x2E",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x2F",
+      "inputs": {
+        "a": 1,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x50",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x51",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x52",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x53",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x54",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x55",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x56",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x57",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x58",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x59",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x5A",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x5B",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x5C",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x5D",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x5E",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x5F",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x60",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x61",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x62",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x63",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x64",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x65",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x66",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x67",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x68",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x69",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x6A",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x6B",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x6C",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x6D",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x6E",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x6F",
+      "inputs": {
+        "a": 1,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "OFF",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0x90",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x91",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x92",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x93",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x94",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x95",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x96",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x97",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x98",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x99",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x9A",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x9B",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x9C",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x9D",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x9E",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0x9F",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xA0",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA1",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA2",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA3",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA4",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA5",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA6",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA7",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA8",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xA9",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xAA",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xAB",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xAC",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xAD",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xAE",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xAF",
+      "inputs": {
+        "a": 2,
+        "b": 1
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "OFF",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xD0",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD1",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD2",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD3",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD4",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD5",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD6",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD7",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD8",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xD9",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xDA",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xDB",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSA",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xDC",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xDD",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xDE",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSB",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xDF",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSA/BUSB"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "OFF"
+      }
+    },
+    {
+      "iov": "0xE0",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE1",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE2",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE3",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE4",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE5",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE6",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE7",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "active",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE8",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xE9",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xEA",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xEB",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "BUSB",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "OFF",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xEC",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xED",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "active"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xEE",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "BUSA",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "OFF",
+        "d5_r4": "ON"
+      }
+    },
+    {
+      "iov": "0xEF",
+      "inputs": {
+        "a": 2,
+        "b": 2
+      },
+      "outputs": {
+        "left": "MIX",
+        "right": "MIX",
+        "base": "BUSB/BUSA"
+      },
+      "virtual": {
+        "v1": "bypass",
+        "v2": "bypass"
+      },
+      "relays": {
+        "d1_r5": "ON",
+        "d1_r7": "ON",
+        "d5_r2": "ON",
+        "d4_r8": "ON",
+        "d5_r4": "ON"
+      }
+    }
+  ]
+}

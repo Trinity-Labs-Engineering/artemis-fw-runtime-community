@@ -1,0 +1,23 @@
+{
+  "name": "artemis-fw",
+  "schema": 1,
+  "firmware": {
+    "path": "stm32cube/artemis-fw/images/artemis-fw_1_0.bin",
+    "sha256": "d94b0f55ffcd3146e7d6bc83bb02b2fb96a9189cd844c794098b62a8bfa7d7ca",
+    "sourceCommit": null,
+    "sourceDirty": null
+  },
+  "runtimePaths": [
+    "main.sh",
+    "requirements.txt",
+    "tools/creset.sh",
+    "tools/flash.sh",
+    "tools/init.sh",
+    "tools/reset.sh",
+    "stm32cube/artemis-fw/images/artemis-fw_1_0.bin",
+    "stm32cube/artemis-fw/tools/artemis_acp.py",
+    "stm32cube/artemis-fw/tools/artemis_flash.py",
+    "DOCS/state_codes/8bit_code_mapping.json",
+    "DOCS/state_codes/iov_code_mapping.json"
+  ]
+}
